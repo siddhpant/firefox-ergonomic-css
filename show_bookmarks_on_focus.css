@@ -1,0 +1,11 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+/* Copyright (c) 2026 Siddh Raman Pant <@siddhpant on GitHub> */
+
+/**
+ * Show bookmarks on address bar focus (and thus show automatically when a new tab opens)
+ * From: https://superuser.com/a/1520406
+ * Original source: https://www.reddit.com/r/FirefoxCSS/comments/emzoi0/show_bookmarks_bar_only_in_new_tab_page/feme6yv/
+ */
+
+#nav-bar:not(:focus-within) + #PersonalToolbar:not(:hover):not(:focus-within):not([customizing]) { visibility: collapse; }
+

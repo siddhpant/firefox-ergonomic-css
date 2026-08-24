@@ -1,0 +1,12 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+/* Copyright (c) 2026 Siddh Raman Pant <@siddhpant on GitHub> */
+
+/**
+ * Remove container icon from URL bar.
+ * From: https://www.reddit.com/r/firefox/comments/nufkm4/is_there_anyway_to_remove_the_container_icon_from/h0x7sfs/
+ */
+
+#pageAction-urlbar-_testpilot-containers {
+    display: none !important
+}
+
