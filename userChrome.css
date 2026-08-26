@@ -1,8 +1,8 @@
 /* SPDX-License-Identifier: MPL-2.0 */
 /* Copyright (c) 2026 Siddh Raman Pant <@siddhpant on GitHub> */
 
-@import url("show_bookmarks_on_focus.css");
-@import url("remove_address_bar_enlargement.css");
-@import url("remove_container_icon_from_url_bar.css");
-@import url("tree_style_sideberry_customizations.css");
+@import url("compact_urlbar_and_ui.css");
 @import url("make_bookmark_toolbar_scrollable.css");
+@import url("remove_container_icon_from_url_bar.css");
+@import url("show_bookmarks_on_focus.css");
+@import url("tree_style_sideberry_customizations.css");
